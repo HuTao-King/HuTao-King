@@ -1,16 +1,21 @@
-## Hi there 👋
+# 你好，我是 HuTao-King
 
-<!--
-**HuTao-King/HuTao-King** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+我做全栈开发，关注业务后台、小程序和流程自动化。我喜欢把一个需求从页面做到接口和数据，再走一遍真实操作，确认结果能保存、问题能追踪。
 
-Here are some ideas to get you started:
+## 项目实践
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| 方向 | 做过的工作 |
+| --- | --- |
+| CRM 审核后台 | 优化评价审核的操作流程。点击参与次数后，在新标签页查看记录，原审核页可以继续操作。 |
+| 微信小程序 | 关注从页面交互到后端接口的联调，核对实际数据来源，并区分模拟器和真机的验证结果。 |
+| 浏览器自动化 | 有 Chrome 扩展接入 CRM 的实践，关注活动目录的读取、分页、去重，以及采集失败时的提示。 |
+
+## 技术栈
+
+- **前端**：React、Next.js、TypeScript、Ant Design
+- **后端**：Python、FastAPI、PostgreSQL
+- **工具**：Git、Docker、Playwright
+
+## 求职方向
+
+全栈开发，尤其是业务系统、运营工具和自动化方向。
